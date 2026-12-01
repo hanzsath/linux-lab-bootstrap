@@ -40,7 +40,7 @@ set number relativenumber cursorline showcmd showmatch
 syntax on
 filetype plugin indent on
 set background=dark
-colorscheme desert
+colorscheme default
 set tabstop=4 shiftwidth=4 softtabstop=4 expandtab
 set autoindent smartindent
 set ignorecase smartcase incsearch hlsearch
